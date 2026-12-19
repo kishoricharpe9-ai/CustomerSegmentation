@@ -2,7 +2,7 @@
 
 An end-to-end unsupervised machine learning project that analyzes real-world retail transaction data to identify customer segments, understand purchasing behavior, and detect unusual customer patterns using RFM analysis, K-Means clustering, DBSCAN, and Isolation Forest.
 
-\<p align="center">   \<a href="[https://customersegmentation-ddd8utwnyuje6g67jzd7jg.streamlit.app/](https://customersegmentation-ddd8utwnyuje6g67jzd7jg.streamlit.app/)">     \<strong>🚀 Live Dashboard\</strong>   \</a>   \&nbsp; | \&nbsp;   \<a href="[https://github.com/kishoricharpe9-ai/CustomerSegmentation](https://github.com/kishoricharpe9-ai/CustomerSegmentation)">     \<strong>GitHub Repository\</strong>   \</a> \</p>
+🚀 Live Dashboard : [https://customersegmentation-ddd8utwnyuje6g67jzd7jg.streamlit.app/](https://customersegmentation-ddd8utwnyuje6g67jzd7jg.streamlit.app/)
 
 ---
 
